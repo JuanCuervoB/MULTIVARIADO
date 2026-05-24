@@ -52,3 +52,13 @@ export interface AssumptionCheck {
   description: string;
   tests: StatisticalTest[];
 }
+
+export interface MarketingRecommendation {
+  title: string;
+  impact: number;
+  text: string;
+  difficulty: string;
+  action: string;
+  colorClass: string;
+}
+
