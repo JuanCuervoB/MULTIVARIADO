@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Spending Predictor & Dashboard",
+  "description": "Un dashboard interactivo que explica el modelo de regresión lineal para predecir el gasto anual de clientes usando estimadores estadísticos, con calculadora de predicciones en tiempo real y análisis de supuestos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
